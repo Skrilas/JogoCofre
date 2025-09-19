@@ -1,0 +1,36 @@
+body {
+    background-image: url(https://img.freepik.com/fotos-gratis/banco-de-madeira-em-fundo-desfocado_23-2147731705.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+}
+
+img {
+    width: 400px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 8%;
+}
+
+.align {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 3%;
+}
+
+#quest{
+    border-width: 5px;
+    border-style: dashed;
+    border-color: black;
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 12%;
+}
+
+#parag {
+    text-align: center;
+}
